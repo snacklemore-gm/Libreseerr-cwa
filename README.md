@@ -1,3 +1,9 @@
+############################
+Changelog:
+  20261127:
+    Forked.
+############################
+
 <p align="center">
   <img src="branding/LibreseerrLogo.png" alt="Libreseerr" width="200">
 </p>
